@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30527105/README.md)
 # qiyuan-agent
 
 **119KB zero-dependency C Agent shell. No pip, no npm, no Docker. Double-click to run.**
